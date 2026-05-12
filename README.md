@@ -32,5 +32,3 @@ Backend: http://localhost:8095 · Frontend: http://localhost:3000
 | GET | /api/containers | List containers |
 | GET | /ws | WebSocket stream |
 
-## License
-MIT — Kenza Nabaghi
